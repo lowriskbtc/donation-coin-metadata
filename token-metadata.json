@@ -1,0 +1,56 @@
+{
+  "name": "Donation Coin",
+  "symbol": "DONATE",
+  "description": "🤝 Community-driven charitable token with 10% tax for monthly voted donations. Beautiful handshake design symbolizes unity in giving. Visit www.donationcoin.xyz to learn more about our charitable mission and join the movement.",
+  "seller_fee_basis_points": 0,
+  "image": "https://i.imgur.com/f86VmWM.png",
+  "external_url": "https://www.donationcoin.xyz",
+  "animation_url": "",
+  "properties": {
+    "category": "currency",
+    "creators": [
+      {
+        "address": "F15W16YFSAMmcvvrq177iaP7ncBUxRMHnyLuV4GkcwyU",
+        "share": 100,
+        "verified": true
+      }
+    ],
+    "files": [
+      {
+        "uri": "https://i.imgur.com/f86VmWM.png",
+        "type": "image/png",
+        "cdn": true
+      }
+    ]
+  },
+  "attributes": [
+    {
+      "trait_type": "Website",
+      "value": "www.donationcoin.xyz"
+    },
+    {
+      "trait_type": "Tax Rate",
+      "value": "10%"
+    },
+    {
+      "trait_type": "Purpose",
+      "value": "Charitable Donations"
+    },
+    {
+      "trait_type": "Governance",
+      "value": "Monthly Community Voting"
+    },
+    {
+      "trait_type": "Design",
+      "value": "Handshake Unity"
+    },
+    {
+      "trait_type": "Blockchain",
+      "value": "Solana"
+    }
+  ],
+  "collection": {
+    "name": "Donation Coin Ecosystem",
+    "family": "Charitable Tokens"
+  }
+}
